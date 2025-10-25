@@ -1,0 +1,8 @@
+C:\Users\User\source\repos\PSuP_Exercises_Week2.3\PSuP_Exercises_Week2.3\bin\Debug\PSuP_Exercises_Week2.3.exe.config
+C:\Users\User\source\repos\PSuP_Exercises_Week2.3\PSuP_Exercises_Week2.3\bin\Debug\PSuP_Exercises_Week2.3.exe
+C:\Users\User\source\repos\PSuP_Exercises_Week2.3\PSuP_Exercises_Week2.3\bin\Debug\PSuP_Exercises_Week2.3.pdb
+C:\Users\User\source\repos\PSuP_Exercises_Week2.3\PSuP_Exercises_Week2.3\obj\Debug\PSuP_Exercises_Week2.3.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\PSuP_Exercises_Week2.3\PSuP_Exercises_Week2.3\obj\Debug\PSuP_Exercises_Week2.3.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\PSuP_Exercises_Week2.3\PSuP_Exercises_Week2.3\obj\Debug\PSuP_Exercises_Week2.3.exe
+C:\Users\User\source\repos\PSuP_Exercises_Week2.3\PSuP_Exercises_Week2.3\obj\Debug\PSuP_Exercises_Week2.3.pdb
+C:\Users\User\source\repos\PSuP_Exercises_Week2.3\PSuP_Exercises_Week2.3\obj\Debug\PSuP_Exercises_Week2.3.exe.config
